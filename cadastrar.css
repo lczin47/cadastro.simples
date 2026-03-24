@@ -1,0 +1,88 @@
+/* --- Mantendo a base do Index --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 1.5rem;
+    color: #1a73e8;
+    text-align: center;
+}
+
+/* --- Estilização do Formulário --- */
+form {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column; /* Coloca um campo embaixo do outro */
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+input {
+    margin-bottom: 15px;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #1a73e8; /* Muda a cor da borda ao clicar */
+}
+
+/* Botões (Cadastrar e Voltar) */
+input[type="submit"], .btn-voltar {
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background 0.3s, transform 0.2s;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover {
+    background-color: #1557b0;
+    transform: scale(1.02);
+}
+
+/* Estilo específico para o botão de voltar para não confundir com o de cadastro */
+input[value="voltar"] {
+    background-color: #6c757d;
+    max-width: 400px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+input[value="voltar"]:hover {
+    background-color: #5a6268;
+}

@@ -1,0 +1,62 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+h1 {
+    margin-bottom: 2rem;
+    color: #1a73e8;
+    text-align: center;
+    padding: 0 10px;
+}
+
+/* Container Principal */
+#principal {
+    background: white;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+}
+
+/* Estilizando a lista e o link */
+li {
+    list-style: none; /* Remove a bolinha do tópico */
+    margin-top: 10px;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #1a73e8;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.3s;
+}
+
+a:hover {
+    background-color: #1557b0;
+    transform: scale(1.05);
+}
+
+/* Espaço para o seu menu futuro */
+.menu {
+    margin-bottom: 1rem;
+}
